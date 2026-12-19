@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pelajaran Ramadhan & Portofolio Kitab</title>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+    <title>Pelajaran Ramadhan — Haniff Portfolio</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -12,17 +12,27 @@
 
     <header class="header">
         <nav class="navbar">
-            <h1 class="logo">H</h1>
-            <ul class="nav-menu">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#profile">Profile</a></li>
-                <li><a href="#skill">Skill</a></li>
-                <li><a href="#project">Projek</a></li>
-                <li><a href="#portfolio">Portofolio Kitab</a></li>
-                <li><a href="#projek-it-section">Projek IT</a></li>
-                <li><a href="#contact">Kontak</a></li>
-            </ul>
-            <button id="theme-toggle" class="theme-toggle">🌙</button>
+            <div class="nav-brand">
+                <span class="logo">H</span>
+                <span class="brand-title">Pelajaran Ramadhan</span>
+            </div>
+            
+            <div class="nav-container-capsule">
+                <ul class="nav-menu">
+                    <li><a href="#home" class="active-nav">Home</a></li>
+                    <li><a href="#profile">Profile</a></li>
+                    <li><a href="#skill">Skill</a></li>
+                    <li><a href="#project">Projek</a></li>
+                    <li><a href="#portfolio">Kitab</a></li>
+                    <li><a href="#projek-it-section">IT</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                    <li><a href="#tugas-rumah">Tugas</a></li> 
+                </ul>
+            </div>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle">🌙</button>
+            </div>
         </nav>
     </header>
 
@@ -43,7 +53,7 @@
                     <span>Kegiatanku di Bulan Ramadhan</span>
                 </h1>
                 <p class="hero-desc">
-                    Saya <strong>Haniff</strong>, seorang UI/UX Designer yang memadukan web portfolio dengan desain kekinian & modern.
+                    Saya <strong>Haniff</strong>, seorang UI/UX Designer yang memadukan web portfolio dengan desain kekinian & modern ala One UI Premium.
                 </p>
                 <a href="#project" class="btn-primary">Lihat Project <i class="fa fa-arrow-right" style="margin-left: 6px;"></i></a>
             </div>
@@ -55,10 +65,12 @@
             </div>
             <div class="profile-title">
                 <h1 class="title">Profile</h1>
-                <p><b>Nama:</b> Haniff</p>
-                <p><b>Tanggal Lahir:</b> 26 Januari 2009</p>
-                <p><b>Tempat Tinggal:</b> Klaten, Cawas, Jawa Tengah</p>
-                <p><b>Role:</b> UI/UX Designer • Developer</p>
+                <div class="profile-info-box">
+                    <p><b>Nama:</b> Haniff</p>
+                    <p><b>Tanggal Lahir:</b> 26 Januari 2009</p>
+                    <p><b>Tempat Tinggal:</b> Klaten, Cawas, Jawa Tengah</p>
+                    <p><b>Role:</b> UI/UX Designer • Developer</p>
+                </div>
                 <p class="text">
                     Saya adalah santri sekaligus developer di sekolah HSI Boarding School (HSIBS) dan sedang membangun portfolio web modern.
                 </p>
@@ -131,20 +143,14 @@
         <section class="portfolio-section" id="portfolio">
             <h2 class="section-title">Portofolio Kitab Akademik</h2>
             <div class="portfolio-grid">
-                
                 <div class="portfolio-card">
                     <h3>Kitab Aqidatuna</h3>
                     <div class="meta-info"><i class="fa fa-user"></i> Pengarang: dr. Sufyan Baswedan L.C M.A</div>
                     <p><b>Ringkasan:</b> Pembelajaran dasar-dasar Aqidah Islam yang kokoh berdasarkan manhaj Ahlussunnah wal Jama'ah.</p>
                     <p><b>Amalan Konkret:</b> Meluruskan niat sebelum memulai amalan murni mencari wajah Allah.</p>
                     <div class="action-buttons">
-                        <a href="./Aqidatuna.docx" download class="btn-download">
-                            <i class="fa fa-download"></i> Unduh Berkas
-                        </a>
-                        <a href="https://drive.google.com/drive/folders/1RoMJ06eWwQvMPLHauQItuSniVKhOxk1X" target="_blank" class="btn-link google-drive">
-                            <i class="fa fa-hdd-o"></i> Google Drive
-                        </a>
-                        
+                        <a href="./Aqidatuna.docx" download class="btn-download"><i class="fa fa-download"></i> Unduh Berkas</a>
+                        <a href="https://drive.google.com/drive/folders/1RoMJ06eWwQvMPLHauQItuSniVKhOxk1X" target="_blank" class="btn-link google-drive"><i class="fa fa-hdd-o"></i> Google Drive</a>
                     </div>
                 </div>
 
@@ -154,13 +160,8 @@
                     <p><b>Ringkasan:</b> Pembelajaran sejarah hidup nabi muhammad secara praktis & ringkas guna membangun kepribadian.</p>
                     <p><b>Amalan Konkret:</b> Merenungi kisah nabi agar menjadi motivasi dalam kehidupan sehari-hari.</p>
                     <div class="action-buttons">
-                        <a href="./Nabiyyuna.docx" download class="btn-download">
-                            <i class="fa fa-download"></i> Unduh Berkas
-                        </a>
-                        <a href="https://drive.google.com/drive/folders/1EbKZFagSQpSJeOcUtv71K_ntIpVigZPR" target="_blank" class="btn-link google-drive">
-                            <i class="fa fa-hdd-o"></i> Google Drive
-                        </a>
-                       
+                        <a href="./Nabiyyuna.docx" download class="btn-download"><i class="fa fa-download"></i> Unduh Berkas</a>
+                        <a href="https://drive.google.com/drive/folders/1EbKZFagSQpSJeOcUtv71K_ntIpVigZPR" target="_blank" class="btn-link google-drive"><i class="fa fa-hdd-o"></i> Google Drive</a>
                     </div>
                 </div>
 
@@ -170,24 +171,16 @@
                     <p><b>Ringkasan:</b> Panduan praktis fikih ibadah berdasarkan mazhab hanbali dengan sistem tanya jawab.</p>
                     <p><b>Amalan Konkret:</b> Memastikan ibadah harian sesuai tata cara syariat yang benar.</p>
                     <div class="action-buttons">
-                        <a href="./Fathul aly.docx" download class="btn-download">
-                            <i class="fa fa-download"></i> Unduh Berkas
-                        </a>
-                        <a href="https://drive.google.com/drive/folders/1oUaI4HrTnIqDCaLywtSQCZ82gSEfrVeZ" target="_blank" class="btn-link google-drive">
-                            <i class="fa fa-hdd-o"></i> Google Drive
-                        </a>
-                        
+                        <a href="./Fathul aly.docx" download class="btn-download"><i class="fa fa-download"></i> Unduh Berkas</a>
+                        <a href="https://drive.google.com/drive/folders/1oUaI4HrTnIqDCaLywtSQCZ82gSEfrVeZ" target="_blank" class="btn-link google-drive"><i class="fa fa-hdd-o"></i> Google Drive</a>
                     </div>
                 </div>
-
             </div>
         </section>
 
         <section class="portfolio-section" id="projek-it-section">
             <h2 class="section-title">Projek IT</h2>
-            
             <div class="mini-capsule-container">
-                
                 <div class="mini-capsule-item">
                     <div class="capsule-left">
                         <div class="capsule-icon-box"><i class="fa fa-terminal"></i></div>
@@ -213,14 +206,12 @@
                         <span>Kunjungi</span> <i class="fa fa-chevron-right"></i>
                     </a>
                 </div>
-
             </div>
         </section>
+
         <section class="portfolio-section" id="projek-bahasa-arab-section">
             <h2 class="section-title">Projek Bahasa Arab</h2>
-            
             <div class="mini-capsule-container">
-                
                 <div class="mini-capsule-item">
                     <div class="capsule-left">
                         <div class="capsule-icon-box arab-icon"><i class="fa fa-book"></i></div>
@@ -233,7 +224,78 @@
                         <span>Kunjungi</span> <i class="fa fa-chevron-right"></i>
                     </a>
                 </div>
+            </div>
+        </section>
 
+        <section class="portfolio-section" id="tugas-rumah"> 
+            <h2 class="section-title">Tugas Rumah</h2>
+            <div class="tugas-grid">
+                <div class="tugas-card">
+                    <img src="ChatGPT-Image-14-Jul-2026,-09.50.06.png" alt="HASIL DISKUSI" class="tugas-img">   
+                    <div class="tugas-card-body">
+                        <h3 class="tugas-card-title">HASIL DISKUSI</h3>
+                        <p class="tugas-card-text">Santri harus menjaga sholat setiap hari</p>
+                        <button class="tugas-link-btn" onclick="openTugasModal('HASIL DISKUSI', 'ChatGPT-Image-14-Jul-2026,-09.50.06.png')">
+                            <span>Lihat Tugas</span> <i class="fa fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tugas-card">
+                    <img src="ChatGPT%20Image%2010%20Jul%202026,%2009.11.40.png" alt="Positif Mindset" class="tugas-img">   
+                    <div class="tugas-card-body">
+                        <h3 class="tugas-card-title">Unlock new skill on my holiday</h3>
+                        <p class="tugas-card-text">Mari bermindset positif di era Gen Z</p>
+                        <button class="tugas-link-btn" onclick="openTugasModal('MARI BERMINDSET POSITIF DI ERA GEN Z', 'ChatGPT%20Image%2010%20Jul%202026,%2009.11.40.png')">
+                            <span>Lihat Tugas</span> <i class="fa fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tugas-card">
+                    <img src="IMG-20260711-WA0013.jpg" alt="Tech Aqidah, Fiqih, Siroh" class="tugas-img">   
+                    <div class="tugas-card-body">
+                        <h3 class="tugas-card-title">Tech Aqidah, Fiqih, Siroh</h3>
+                        <p class="tugas-card-text">Jangan lupa untuk mepelajarinya dan mengamalkannya utk segala hal di kehidupan kita</p>
+                        <button class="tugas-link-btn" onclick="openTugasModal('TECH AQIDAH, FIQIH, SIROH', 'IMG-20260711-WA0013.jpg')">
+                            <span>Lihat Gambar</span> <i class="fa fa-chevron-right"></i>
+                        </button>
+                        <button class="tugas-link-btn video-btn" onclick="openTugasModal('VIDEO TECH AQIDAH', 'VID_20260711_052452.mp4')">
+                            <span>Lihat Video</span><i class="fa fa-play-circle"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tugas-card">
+                    <img src="Screenshot_2026-07-16-17-12-04-328_com.whatsapp.jpg" alt="MENELPON GURU" class="tugas-img">   
+                    <div class="tugas-card-body">
+                        <h3 class="tugas-card-title">MENELPON GURU</h3>
+                        <p class="tugas-card-text">meminta nasehat utk kehidupan sehari-hari</p>
+                        <button class="tugas-link-btn" onclick="openTugasModal('MENELPON GURU', 'Screenshot_2026-07-16-17-12-04-328_com.whatsapp.jpg')">
+                            <span>Lihat Gambar</span> <i class="fa fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tugasModal" class="tugas-modal-overlay">
+                <div class="tugas-modal-content">
+                    <button class="modal-close-x" onclick="closeTugasModal()">&times;</button>
+                    <div class="modal-header-tag">Tugas Harian Rumah</div>
+                    <h2 class="modal-title" id="modalTitle">Detail Tugas</h2>
+                    <div class="modal-status-badge"><i class="fa fa-check-circle"></i> Wajib Setiap Hari</div>
+                    
+                    <div class="modal-body-media">
+                        <img src="" id="modalTaskImg" alt="Gambar Tugas Full" class="modal-img-display" style="display:none;">
+                        <video src="" id="modalTaskVideo" controls class="modal-video-display" style="display:none; width:100%; border-radius:16px;"></video>
+                    </div>
+                    
+                    <div class="modal-action-footer">
+                        <button class="btn-back-home" onclick="closeTugasModal()">
+                            <i class="fa fa-home"></i> Tutup & Kembali
+                        </button>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -246,7 +308,6 @@
                 <a href="https://whatsapp.com" target="_blank" class="button"><i class="fa fa-whatsapp"></i> WhatsApp</a>
                 <a href="https://youtube.com" target="_blank" class="button"><i class="fa fa-youtube"></i> YouTube</a>
             </div>
-            </div>
         </section>
     </main>
 
@@ -257,11 +318,98 @@
     </footer>
 
     <script>
+        // 1. SYSTEM TEMA & MEMORI
         const toggleBtn = document.getElementById("theme-toggle");
+        
+        if (localStorage.getItem("theme") === "light") {
+            document.body.classList.add("light");
+            toggleBtn.textContent = "☀️";
+        }
+
         toggleBtn.addEventListener("click", () => {
             document.body.classList.toggle("light");
-            toggleBtn.textContent = document.body.classList.contains("light") ? "☀️" : "🌙";
+            const theme = document.body.classList.contains("light") ? "light" : "dark";
+            toggleBtn.textContent = theme === "light" ? "☀️" : "🌙";
+            localStorage.setItem("theme", theme);
         });
+
+        // 2. INTERSECTION OBSERVER (ANIMASI REVEAL ONE UI SLIDE-UP)
+        const revealElements = document.querySelectorAll('.skill-card, .project-card, .portfolio-card, .mini-capsule-item, .foto-profile, .tugas-card');
+        
+        const revealOnScroll = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('reveal-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1, rootMargin: "0px 0px -30px 0px" });
+
+        revealElements.forEach(element => {
+            element.classList.add('reveal-hidden');
+            revealOnScroll.observe(element);
+        });
+
+        // 3. ACTIVE MENU HIGHLIGHTER
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-menu a');
+
+        window.addEventListener('scroll', () => {
+            let currentSectionId = "";
+            const scrollPosition = window.scrollY + 180;
+
+            sections.forEach(section => {
+                if (scrollPosition >= section.offsetTop && scrollPosition < section.offsetTop + section.offsetHeight) {
+                    currentSectionId = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active-nav');
+                if (link.getAttribute('href') === `#${currentSectionId}`) {
+                    link.classList.add('active-nav');
+                }
+            });
+        });
+
+        // 4. CLEAN & SINGLE DEFINED MODAL HANDLER
+        const modal = document.getElementById("tugasModal");
+
+        function openTugasModal(title, mediaSrc) {
+            const modalTitle = document.getElementById("modalTitle");
+            const modalTaskImg = document.getElementById("modalTaskImg");
+            const modalTaskVideo = document.getElementById("modalTaskVideo");
+
+            modalTitle.textContent = title;
+            
+            if (mediaSrc.endsWith('.mp4')) {
+                modalTaskImg.style.display = "none";
+                modalTaskVideo.style.display = "block";
+                modalTaskVideo.src = mediaSrc;
+                modalTaskVideo.play().catch(e => console.log("Autoplay blocked"));
+            } else {
+                modalTaskVideo.style.display = "none";
+                modalTaskVideo.pause();
+                modalTaskImg.style.display = "block";
+                modalTaskImg.src = mediaSrc;
+            }
+            
+            modal.classList.add("active");
+            document.body.style.overflow = "hidden";
+        }
+
+        function closeTugasModal() {
+            const modalTaskVideo = document.getElementById("modalTaskVideo");
+            modalTaskVideo.pause();
+            modal.classList.remove("active");
+            document.body.style.overflow = "auto";
+        }
+
+        window.onclick = function(event) {
+            if (event.target == modal) {
+                closeTugasModal();
+            }
+        }
     </script>
 </body>
 </html>
